@@ -1,0 +1,127 @@
+{
+  "name": "AFK Bot",
+  "bot-account": {
+    "username": "Bongobultu",
+    "password": "",
+    "type": "offline"
+  },
+  "bots": [
+    {
+      "username": "Bongobultu",
+      "password": "",
+      "authPassword": "",
+      "type": "offline",
+      "enabled": true
+    },
+    {
+      "username": "Bongobultu2",
+      "password": "",
+      "authPassword": "",
+      "type": "offline",
+      "enabled": true
+    },
+    {
+      "username": "Bongobultu3",
+      "password": "",
+      "authPassword": "",
+      "type": "offline",
+      "enabled": true
+    },
+    {
+      "username": "Bongobultu4",
+      "password": "",
+      "authPassword": "",
+      "type": "offline",
+      "enabled": true
+    },
+    {
+      "username": "Bongobultu5",
+      "password": "",
+      "authPassword": "",
+      "type": "offline",
+      "enabled": true
+    }
+  ],
+  "multi-bot": {
+    "stagger-delay": 10000,
+    "view-distance": 2,
+    "light-mode": true
+  },
+  "server": {
+    "ip": "51.89.173.152",
+    "port": 10242,
+    "version": "1.21.11",
+    "try-creative": false
+  },
+  "position": {
+    "enabled": true,
+    "x": 0,
+    "y": 100,
+    "z": 0
+  },
+  "utils": {
+    "auto-auth": {
+      "enabled": true,
+      "password": "lol404"
+    },
+    "anti-afk": {
+      "enabled": true,
+      "sneak": true
+    },
+    "chat-messages": {
+      "enabled": false,
+      "repeat": true,
+      "repeat-delay": 120,
+      "messages": [
+      
+      ]
+    },
+    "chat-log": true,
+    "auto-reconnect": true,
+    "auto-reconnect-delay": 2000,
+    "max-reconnect-delay": 120000
+  },
+  "movement": {
+    "enabled": false,
+    "circle-walk": {
+      "enabled": false,
+      "radius": 4,
+      "speed": 3000
+    },
+    "look-around": {
+      "enabled": true,
+      "interval": 5000
+    },
+    "random-jump": {
+      "enabled": true,
+      "interval": 10000
+    }
+  },
+  "modules": {
+    "avoidMobs": true,
+    "combat": true,
+    "beds": false,
+    "chat": true,
+    "console-commands": true
+  },
+  "combat": {
+    "attack-mobs": true,
+    "auto-eat": true
+  },
+  "beds": {
+    "pick-up-day": false,
+    "place-night": false
+  },
+  "discord": {
+    "enabled": false,
+    "webhookUrl": "",
+    "events": {
+      "connect": true,
+      "disconnect": true,
+      "chat": false
+    }
+  },
+  "chat": {
+    "respond": false
+  }
+}
